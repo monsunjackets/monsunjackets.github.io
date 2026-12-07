@@ -20,13 +20,14 @@ benefits:
     proof: Rok dłużej niż 2 lata ustawowej odpowiedzialności sprzedawcy za niezgodność towaru z umową.
     href: /gwarancja/
 images:
-  - src: ../../assets/products/ramoneska-skorzana-z-podpinka/ramoneska__liner-half.jpg
-    alt: Ramoneska z czarnej skóry z do połowy wpiętą pikowaną podpinką w kolorze petrol
-    ai: true
+  # No `state`: the two flat lays are separate generations, not one frame, so they stay apart in the gallery
+  # instead of swapping in place under the liner toggle.
   - src: ../../assets/products/ramoneska-skorzana-z-podpinka/ramoneska__flat__in.jpg
-    alt: Ramoneska z wpiętą podpinką rozłożona na jasnym tle, obok szalik i okulary
+    alt: Czarna ramoneska rozłożona na jasnym tle, z pikowaną podpinką w kolorze petrol wpiętą na zamki wzdłuż obu pół
     ai: true
-    state: in
+  - src: ../../assets/products/ramoneska-skorzana-z-podpinka/ramoneska__flat__out.jpg
+    alt: Czarna ramoneska rozłożona na jasnym tle, bez podpinki, z szarą podszewką i pustymi zamkami na podpinkę wzdłuż obu pół
+    ai: true
 sizes:
   - { size: S, chest: 52, chestWithLiner: 50, back: 62, sleeve: 62 }
   - { size: M, chest: 55, chestWithLiner: 53, back: 64, sleeve: 63 }

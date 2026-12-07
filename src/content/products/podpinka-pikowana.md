@@ -18,7 +18,10 @@ benefits:
   - title: Także jako kamizelka
     proof: Wypiętą podpinkę będzie można nosić osobno, pod płaszcz albo w chłodnym biurze.
     href: /podpinka/
-images: []
+images:
+  - src: ../../assets/products/podpinka-pikowana/podpinka__alone.jpg
+    alt: Pikowana podpinka bez rękawów w kolorze petrol, rozłożona na jasnym tle, z rozsuniętymi zamkami wzdłuż obu krawędzi przodu
+    ai: true
 sizesAreExample: true
 care:
   - Przed praniem wypnij podpinkę z kurtki i pierz ją osobno. Temperaturę prania podamy na metce, gdy wybierzemy materiał.
