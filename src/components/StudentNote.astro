@@ -1,0 +1,18 @@
+---
+// The student-project disclosure above the header on every page (lecture "Website, Blog and Ethics", slides 3 and 10).
+// The footer says it too, but a visitor from a social post lands mid-page and may never reach the footer.
+---
+<aside class="student-note" aria-label="Informacja o projekcie">
+  <p class="wrap">
+    <strong>Projekt studencki Politechniki Wrocławskiej.</strong> MONSUN niczego nie sprzedaje.{' '}
+    <a href="/o-nas/">Więcej o projekcie</a>
+  </p>
+</aside>
+
+<style>
+  .student-note { background: var(--ink); color: var(--canvas); }
+  p { margin: 0; padding-block: .45rem; font-size: var(--step--1); text-align: center; }
+  a { color: inherit; white-space: nowrap; }
+  /* The global focus ring is --focus, which is this bar's own background in the light theme. */
+  a:focus-visible { outline-color: currentColor; }
+</style>
