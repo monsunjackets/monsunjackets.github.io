@@ -30,7 +30,7 @@ published: "[RRRR-MM-DD]"
 answer: "[Odpowiedź w 2–3 zdaniach.]"
 
 photo:
-  # Your own photo, never an AI-generated one.
+  # Your own photo. An AI illustration instead: replace `by` and `own` with `ai: true`; the site labels it as AI.
   src: ../../assets/posts/[slug]/[plik].jpg
   # What the photo shows, for people who can't see it. At least 10 characters.
   alt: "[Co widać na zdjęciu]"

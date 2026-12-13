@@ -1,6 +1,8 @@
 // Content collections (ADR 0001 §3, widened in plan 0002 M5a). The schemas enforce the blog anatomy from the
-// lecture and the honesty rules: a post without its keyword, author, date, answer, own photo, product link or
-// AI disclosure fails the build, and every product image must say whether it is AI-made.
+// lecture and the honesty rules: a post without its keyword, author, date, answer, photo, product link or AI
+// disclosure fails the build, and every product image must say whether it is AI-made. A post's photo is either the
+// author's own (`own: true`, credited) or an AI illustration (`ai: true`, labelled as such): the owner chose AI
+// illustrations for the first posts on 13 Dec 2026, knowing the lecture asks for an own photo.
 import { defineCollection, reference } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
@@ -63,7 +65,10 @@ const posts = defineCollection({
         published: z.coerce.date(),
         updated: z.coerce.date().optional(),
         answer: z.string().min(80).max(400),
-        photo: z.object({ src: image(), alt: z.string().min(10), by: z.string(), own: z.literal(true) }),
+        photo: z.union([
+          z.object({ src: image(), alt: z.string().min(10), by: z.string(), own: z.literal(true) }).strict(),
+          z.object({ src: image(), alt: z.string().min(10), ai: z.literal(true) }).strict(),
+        ]),
         product: reference('products'),
         aiUse: z.string().min(30),
         draft: z.boolean().default(false),
