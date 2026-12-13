@@ -18,7 +18,10 @@ benefits:
   - title: Planowane 3 lata gwarancji na szwy i zamki
     proof: Rok dłużej niż 2 lata ustawowej odpowiedzialności sprzedawcy za niezgodność towaru z umową.
     href: /gwarancja/
-images: []
+images:
+  - src: ../../assets/products/kurtka-jeansowa-na-podpinke/jeansowa__flat__in.jpg
+    alt: Rozpięta kurtka jeansowa rozłożona na jasnym tle, z wpiętą na zamki pikowaną podpinką w kolorze petrol, sprzedawaną osobno
+    ai: true
 sizesAreExample: true
 care:
   - Przed praniem wypnij podpinkę i zapnij zamki.
