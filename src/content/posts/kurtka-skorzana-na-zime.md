@@ -23,14 +23,11 @@ Zależy od zimy, a polskie bywają bardzo różne. Według IMGW-PIB styczeń 202
 o 0,1 °C więcej niż norma z lat 1991–2020, a w Suwałkach 18 stycznia zanotowano −26,4 °C
 ([komunikat IMGW-PIB](https://imgw.pl/sites/default/files/2021-02/imgw_komunikat_0215_warunki-termiczne-w-polsce-w-styczniu-2021-r.pdf)).
 
-Producenci nie wskazują jednej liczby. Alpha Industries opisuje swoją najcieplejszą kategorię kurtek jako
-przeznaczoną na −4 do 4 °C „albo zimniej, z warstwami”
-([Alpha Industries](https://help.alphaindustries.com/en-US/is-this-alpha-industries-jacket-warm-enough-for-cold-weather-231469)).
-Kapten & Son umieszcza kurtki skórzane przy około 15 °C
-([Kapten & Son](https://kapten-son.com/en/experience-hub/products/temperature-guide)). Rudsak przypisuje swoim
-kurtkom progi od −5 do −30 °C, ale nie podaje, jak je ustalił
+Producenci nie wskazują jednej liczby. Kapten & Son umieszcza kurtki skórzane w przedziale 15–20 °C
+([Kapten & Son](https://kapten-son.com/en/experience-hub/products/temperature-guide)). Rudsak, który szyje też
+kurtki skórzane, przypisuje swoim kurtkom progi od −5 do −30 °C, ale nie podaje, jak je ustalił
 ([Rudsak](https://us.rudsak.com/blogs/rudsak/rudsak-temperature-rating-guide)). Dlatego nie piszemy, do ilu stopni
-wystarczy sama skóra: nikt tego nie zmierzył tak, żeby dało się to sprawdzić.
+wystarczy sama skóra: producenci, których sprawdziliśmy, nie podają metody pomiaru.
 
 ## Warstwy: co nosić pod skórą
 

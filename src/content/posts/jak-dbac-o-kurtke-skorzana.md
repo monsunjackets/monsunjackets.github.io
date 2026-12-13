@@ -28,7 +28,7 @@ producentów kurtek skórzanych i konserwatorów, którzy dbają o skórę w muz
 Nie wszyscy suszą tak samo. Polski producent odzieży motocyklowej Seca radził w rozmowie z Auto Światem rozłożyć
 mokrą skórę na płaskiej powierzchni
 ([Auto Świat](https://www.auto-swiat.pl/wiadomosci/motocykle/jak-czyscic-ubrania-motocyklowe/6hwvwhq)). Co do
-jednego wszyscy się zgadzają: żadnego kaloryfera ani słońca.
+jednego wszyscy się zgadzają: żadnego kaloryfera ani innego źródła ciepła. Belstaff dodaje: ani słońca.
 
 ## Nie zamykaj mokrej kurtki w szafie
 
