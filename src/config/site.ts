@@ -28,7 +28,12 @@ export interface SiteConfig {
 export const site: SiteConfig = {
   url: 'https://monsunjackets.github.io',
   ga4Id: 'G-JX3JCF15NN',
-  form: null,
+  form: {
+    mode: 'post',
+    action: 'https://docs.google.com/forms/d/e/1FAIpQLSeuLUXwVrNAhn_Wm3hEvJmuVyCf5JeZv18mEe2ehifkkbo0wg/formResponse',
+    entries: { email: 'entry.950492237', consent: 'entry.908775132', source: 'entry.266084883' },
+    consentValue: 'Zgadzam się, by zespół MONSUN wysłał mi jeden e-mail o starcie marki albo o zakończeniu projektu.',
+  },
   contactEmail: 'wearmonsun@gmail.com',
   gscVerification: null,
   social: [],
