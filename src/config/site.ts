@@ -35,7 +35,7 @@ export const site: SiteConfig = {
     consentValue: 'Zgadzam się, by zespół MONSUN wysłał mi jeden e-mail o starcie marki albo o zakończeniu projektu.',
   },
   contactEmail: 'wearmonsun@gmail.com',
-  gscVerification: null,
+  gscVerification: 'xh7XKbFLxt69IFyCCULssCgiqKxushpZmv4aVj7ABzg',
   social: [],
   launchList: { deleteBy: '2027-02-28' },
 };
