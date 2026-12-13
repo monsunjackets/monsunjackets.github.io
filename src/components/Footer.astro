@@ -20,6 +20,11 @@ import { site } from '../config/site.ts';
       <li><a href="/prywatnosc/">Prywatność</a></li>
     </ul>
     <div class="privacy">
+      {site.social.length > 0 && (
+        <ul class="social" aria-label="Nasze konta">
+          {site.social.map((profile) => <li><a href={profile.url} rel="me">{profile.name}</a></li>)}
+        </ul>
+      )}
       {site.ga4Id === null ? (
         <p class="note">Strona nie używa plików cookie ani narzędzi analitycznych.</p>
       ) : (
@@ -37,7 +42,7 @@ import { site } from '../config/site.ts';
   .disclosure :global(svg) { height: 1.1rem; width: auto; aspect-ratio: 9757.7 / 1687; color: var(--ink); }
   ul { list-style: none; margin: 0; padding: 0; display: grid; gap: .4rem; align-content: start; }
   a { color: var(--ink); }
-  .privacy { display: grid; gap: .4rem; align-content: start; justify-items: start; }
+  .privacy { display: grid; gap: .8rem; align-content: start; justify-items: start; }
   .link { font: inherit; color: var(--ink); background: none; border: 0; padding: 0; cursor: pointer; text-align: start;
     text-decoration: underline; text-underline-offset: .18em; text-decoration-thickness: 1px; }
   .link:hover { text-decoration-thickness: 2px; }

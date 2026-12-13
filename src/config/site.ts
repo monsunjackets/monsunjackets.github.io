@@ -36,6 +36,8 @@ export const site: SiteConfig = {
   },
   contactEmail: 'wearmonsun@gmail.com',
   gscVerification: 'xh7XKbFLxt69IFyCCULssCgiqKxushpZmv4aVj7ABzg',
-  social: [],
+  social: [
+    { name: 'TikTok', url: 'https://www.tiktok.com/@monsun.wear' },
+  ],
   launchList: { deleteBy: '2027-02-28' },
 };
