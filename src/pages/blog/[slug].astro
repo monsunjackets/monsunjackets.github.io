@@ -1,6 +1,6 @@
 ---
 // A blog post, in the order of the lecture's anatomy (slide 7; ADR 0001 §3): title with the keyword, author and
-// date, the answer first, the own photo, the body, the product link and the AI disclosure. Every element comes from
+// date, the answer first, the photo, the body, the product link and the AI disclosure. Every element comes from
 // a required schema field, so a post that lacks one does not build.
 import { render, type CollectionEntry } from 'astro:content';
 import { getImage } from 'astro:assets';
@@ -8,11 +8,11 @@ import Base from '../../layouts/Base.astro';
 import LaunchList from '../../modules/launch-list/index.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import Byline from '../../components/editorial/Byline.astro';
-import OwnPhoto from '../../components/editorial/OwnPhoto.astro';
+import PostPhoto from '../../components/editorial/PostPhoto.astro';
 import Prose from '../../components/editorial/Prose.astro';
 import ProductCard from '../../components/editorial/ProductCard.astro';
 import { authorOf, listedPosts, productOf } from '../../components/editorial/content.ts';
-import { readingMinutes } from '../../lib/editorial.ts';
+import { postPreviewAlt, readingMinutes } from '../../lib/editorial.ts';
 import { blogPostingJsonLd, breadcrumbListJsonLd } from '../../lib/schema.ts';
 
 export async function getStaticPaths() {
@@ -35,7 +35,7 @@ const crumbs = [
   { name: 'Blog', path: '/blog/' },
   { name: title, path },
 ];
-// The own photo, cropped to the 1200×630 link-preview size that Base declares for og:image.
+// The post's photo, cropped to the 1200×630 link-preview size that Base declares for og:image.
 const preview = await getImage({ src: photo.src, width: 1200, height: 630, fit: 'cover', format: 'jpeg' });
 const jsonLd = [
   blogPostingJsonLd({
@@ -50,7 +50,7 @@ const jsonLd = [
   breadcrumbListJsonLd(crumbs),
 ];
 ---
-<Base title={title} description={description} image={preview.src} imageAlt={photo.alt} jsonLd={jsonLd}>
+<Base title={title} description={description} image={preview.src} imageAlt={postPreviewAlt(photo)} jsonLd={jsonLd}>
   <div class="wrap">
     <Breadcrumbs items={crumbs} />
     <article class="article reading">
@@ -63,7 +63,7 @@ const jsonLd = [
         <h2 id="w-skrocie">W skrócie</h2>
         <p>{answer}</p>
       </section>
-      <OwnPhoto photo={photo} />
+      <PostPhoto photo={photo} />
       <Prose><Content /></Prose>
       <ProductCard product={product} />
       <p class="ai-use"><strong>Jak pomogło AI.</strong> {aiUse}</p>

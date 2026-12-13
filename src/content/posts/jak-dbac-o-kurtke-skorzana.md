@@ -3,16 +3,14 @@ title: "Jak dbać o kurtkę skórzaną, gdy pada deszcz"
 description: "Jak wysuszyć mokrą kurtkę skórzaną, kiedy sięgnąć po balsam i impregnat i jak ją przechować. Według producentów kurtek i konserwatorów."
 keyword: jak dbać o kurtkę skórzaną
 author: nishanth
-published: 2026-12-14
+published: 2026-12-13
 answer: "Mokrą kurtkę osusz z wierzchu suchą ściereczką i powieś na szerokim wieszaku w temperaturze pokojowej, z dala od kaloryfera i słońca. Nie pierz jej w pralce i nie susz w suszarce. Gdy po wyschnięciu skóra wygląda na suchą, nałóż balsam do skóry. Impregnat w sprayu nakładaj na zewnątrz."
 photo:
-  src: ../../assets/dev/placeholder.jpg
-  alt: Miejsce na własne zdjęcie autora
-  by: do uzupełnienia
-  own: true
+  src: ../../assets/posts/jak-dbac-o-kurtke-skorzana/jak-dbac-o-kurtke-skorzana.jpg
+  alt: Czarny skórzany płaszcz z kroplami deszczu schnie na drewnianym wieszaku w jasnym pokoju, pod nim taboret ze ściereczką i puszką balsamu
+  ai: true
 product: plaszcz-skorzany-z-podpinka
-aiUse: "Źródła wyszukał i pierwszą wersję tekstu napisał Claude (Anthropic). Tekst sprawdził i zatwierdził Miłosz L."
-draft: true
+aiUse: "Źródła wyszukał i pierwszą wersję tekstu napisał Claude (Anthropic). Ilustrację wygenerowaliśmy w Google Flow. Tekst sprawdził i zatwierdził Miłosz L."
 ---
 
 Deszcz skórze nie służy, ale jedna ulewa jej nie zniszczy, jeśli kurtkę dobrze wysuszysz. Zebraliśmy zalecenia
@@ -30,7 +28,7 @@ producentów kurtek skórzanych i konserwatorów, którzy dbają o skórę w muz
 Nie wszyscy suszą tak samo. Polski producent odzieży motocyklowej Seca radził w rozmowie z Auto Światem rozłożyć
 mokrą skórę na płaskiej powierzchni
 ([Auto Świat](https://www.auto-swiat.pl/wiadomosci/motocykle/jak-czyscic-ubrania-motocyklowe/6hwvwhq)). Co do
-jednego wszyscy się zgadzają: żadnego kaloryfera ani słońca.
+jednego wszyscy się zgadzają: żadnego kaloryfera ani innego źródła ciepła. Belstaff dodaje: ani słońca.
 
 ## Nie zamykaj mokrej kurtki w szafie
 

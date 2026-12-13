@@ -12,6 +12,11 @@
 //   160 characters, otherwise the whole sentences that fit, otherwise whole words followed by „…”.
 // - checkWayRange(way): the /podpinka/ scale draws whole degrees from SCALE_MIN_C to SCALE_MAX_C; a way outside
 //   that axis, with a fractional bound or with from ≥ to throws, naming the way, instead of drawing a wrong bar.
+// - postPhotoCaption(photo) / postPreviewAlt(photo): what a post's photo says about itself. An own photo is
+//   credited and declared not AI; an AI illustration carries POST_AI_LABEL in its caption, in its link-preview alt
+//   text and next to it in lists, as product images carry „Wizualizacja AI”.
+// - disclosesAi(aiUse): whether a post's „Jak pomogło AI” line admits AI use, so a post with an AI illustration
+//   cannot say it used none.
 // No astro:* imports, so Node runs these in tests.
 
 import { toInstant } from './dates.ts';
@@ -19,6 +24,29 @@ import { DESCRIPTION_MAX_LENGTH } from './seo.ts';
 
 export interface DraftFlag {
   data: { draft?: boolean | undefined };
+}
+
+export const POST_AI_LABEL = 'Ilustracja przygotowana z AI';
+
+/** A post's photo as the schema admits it: the author's own, credited, or an AI illustration. */
+export type PostPhotoKind = { alt: string } & ({ own: true; by: string } | { ai: true });
+
+export function postPhotoCaption(photo: PostPhotoKind): string {
+  if ('ai' in photo) return `${POST_AI_LABEL}.`;
+  // „Miłosz L.” already ends the sentence.
+  const credit = /[.!?]$/u.test(photo.by) ? photo.by : `${photo.by}.`;
+  return `Zdjęcie: ${credit} Własne zdjęcie, nie z AI.`;
+}
+
+export function postPreviewAlt(photo: PostPhotoKind): string {
+  return 'ai' in photo ? `${photo.alt} (${POST_AI_LABEL})` : photo.alt;
+}
+
+/** The template's text for a post made without AI; any other line is taken as a disclosure. */
+export const NO_AI_USE = /nie korzystali[śs]my z ai/iu;
+
+export function disclosesAi(aiUse: string): boolean {
+  return !NO_AI_USE.test(aiUse);
 }
 
 export function isListed(post: DraftFlag, production: boolean): boolean {

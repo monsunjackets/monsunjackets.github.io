@@ -30,7 +30,7 @@ published: "[RRRR-MM-DD]"
 answer: "[Odpowiedź w 2–3 zdaniach.]"
 
 photo:
-  # Your own photo, never an AI-generated one.
+  # Your own photo. An AI illustration instead: replace `by` and `own` with `ai: true`; the site labels it as AI.
   src: ../../assets/posts/[slug]/[plik].jpg
   # What the photo shows, for people who can't see it. At least 10 characters.
   alt: "[Co widać na zdjęciu]"
@@ -42,7 +42,7 @@ photo:
 # plaszcz-skorzany-z-podpinka, kurtka-jeansowa-na-podpinke, podpinka-pikowana
 product: "[produkt]"
 
-# „Jak pomogło AI”: what AI did and what is yours, at least 30 characters. If you used none:
+# „Jak pomogło AI”: what AI did and what is yours, at least 30 characters. An AI illustration counts. If you used none:
 # „Przy tym wpisie nie korzystaliśmy z AI.” Every AI use is also a row in the report's AI-use log.
 aiUse: "[Co zrobiło AI, a co jest Twoje.]"
 
