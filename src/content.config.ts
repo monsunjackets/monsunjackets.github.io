@@ -7,6 +7,7 @@ import { defineCollection, reference } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 import { KEYWORDS, containsKeyword } from './lib/keywords.ts';
+import { disclosesAi } from './lib/editorial.ts';
 
 const products = defineCollection({
   loader: glob({ pattern: '*.md', base: './src/content/products' }),
@@ -76,6 +77,10 @@ const posts = defineCollection({
       .refine((p) => containsKeyword(p.title, p.keyword), {
         path: ['title'],
         message: 'Tytuł musi zawierać słowo kluczowe',
+      })
+      .refine((p) => !('ai' in p.photo) || disclosesAi(p.aiUse), {
+        path: ['aiUse'],
+        message: 'Wpis ma ilustrację z AI: napisz o niej w aiUse',
       }),
 });
 

@@ -3,8 +3,12 @@ import assert from 'node:assert/strict';
 import {
   byNewest,
   checkWayRange,
+  disclosesAi,
   initials,
   isListed,
+  POST_AI_LABEL,
+  postPhotoCaption,
+  postPreviewAlt,
   readingMinutes,
   SCALE_MAX_C,
   SCALE_MIN_C,
@@ -106,4 +110,23 @@ test('a way off the scale, fractional or reversed throws, naming the way', () =>
       message: new RegExp(`^Sposób noszenia „Sama kurtka”: zakres ${fromC}…${toC}°C`),
     });
   }
+});
+
+test('postPhotoCaption credits an own photo and labels an AI illustration', () => {
+  assert.equal(postPhotoCaption({ alt: 'Kurtka na wieszaku', own: true, by: 'Miłosz L.' }),
+    'Zdjęcie: Miłosz L. Własne zdjęcie, nie z AI.');
+  assert.equal(postPhotoCaption({ alt: 'Kurtka na wieszaku', own: true, by: 'Filip G' }),
+    'Zdjęcie: Filip G. Własne zdjęcie, nie z AI.');
+  assert.equal(postPhotoCaption({ alt: 'Kurtka na wieszaku', ai: true }), `${POST_AI_LABEL}.`);
+});
+
+test('postPreviewAlt keeps the AI label in the link-preview alt text, as product previews do', () => {
+  assert.equal(postPreviewAlt({ alt: 'Kurtka na wieszaku', ai: true }), `Kurtka na wieszaku (${POST_AI_LABEL})`);
+  assert.equal(postPreviewAlt({ alt: 'Kurtka na wieszaku', own: true, by: 'Miłosz L.' }), 'Kurtka na wieszaku');
+});
+
+test('disclosesAi rejects the template line for a post made without AI', () => {
+  assert.equal(disclosesAi('Przy tym wpisie nie korzystaliśmy z AI.'), false);
+  assert.equal(disclosesAi('przy tym wpisie NIE KORZYSTALIŚMY Z AI'), false);
+  assert.equal(disclosesAi('Ilustrację wygenerowaliśmy w Google Flow, tekst jest autora.'), true);
 });

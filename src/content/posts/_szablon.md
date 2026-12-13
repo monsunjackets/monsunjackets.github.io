@@ -42,7 +42,7 @@ photo:
 # plaszcz-skorzany-z-podpinka, kurtka-jeansowa-na-podpinke, podpinka-pikowana
 product: "[produkt]"
 
-# „Jak pomogło AI”: what AI did and what is yours, at least 30 characters. If you used none:
+# „Jak pomogło AI”: what AI did and what is yours, at least 30 characters. An AI illustration counts. If you used none:
 # „Przy tym wpisie nie korzystaliśmy z AI.” Every AI use is also a row in the report's AI-use log.
 aiUse: "[Co zrobiło AI, a co jest Twoje.]"
 

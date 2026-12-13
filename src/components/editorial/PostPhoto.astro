@@ -4,19 +4,13 @@
 // it, the caption states it.
 import { Image } from 'astro:assets';
 import type { CollectionEntry } from 'astro:content';
+import { postPhotoCaption } from '../../lib/editorial.ts';
 
 export interface Props {
   photo: CollectionEntry<'posts'>['data']['photo'];
 }
 const { photo } = Astro.props;
-let caption: string;
-if ('own' in photo) {
-  // „Miłosz L.” already ends the sentence.
-  const credit = /[.!?]$/u.test(photo.by) ? photo.by : `${photo.by}.`;
-  caption = `Zdjęcie: ${credit} Własne zdjęcie, nie z AI.`;
-} else {
-  caption = 'Ilustracja przygotowana z AI.';
-}
+const caption = postPhotoCaption(photo);
 ---
 <figure class="post-photo">
   <Image

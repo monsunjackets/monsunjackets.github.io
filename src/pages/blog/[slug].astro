@@ -12,7 +12,7 @@ import PostPhoto from '../../components/editorial/PostPhoto.astro';
 import Prose from '../../components/editorial/Prose.astro';
 import ProductCard from '../../components/editorial/ProductCard.astro';
 import { authorOf, listedPosts, productOf } from '../../components/editorial/content.ts';
-import { readingMinutes } from '../../lib/editorial.ts';
+import { postPreviewAlt, readingMinutes } from '../../lib/editorial.ts';
 import { blogPostingJsonLd, breadcrumbListJsonLd } from '../../lib/schema.ts';
 
 export async function getStaticPaths() {
@@ -50,7 +50,7 @@ const jsonLd = [
   breadcrumbListJsonLd(crumbs),
 ];
 ---
-<Base title={title} description={description} image={preview.src} imageAlt={photo.alt} jsonLd={jsonLd}>
+<Base title={title} description={description} image={preview.src} imageAlt={postPreviewAlt(photo)} jsonLd={jsonLd}>
   <div class="wrap">
     <Breadcrumbs items={crumbs} />
     <article class="article reading">

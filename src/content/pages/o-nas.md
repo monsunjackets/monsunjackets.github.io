@@ -1,7 +1,7 @@
 ---
 title: "O nas: skąd MONSUN i co jest jeszcze planem"
 description: MONSUN to koncepcyjna marka kurtek z podpinką, projekt trzech studentów Politechniki Wrocławskiej. Co już jest, a co dopiero planujemy.
-updated: 2026-11-25
+updated: 2026-12-13
 ---
 
 MONSUN to projekt studencki. Powstaje na zajęciach Digital Marketing and Social Media na Politechnice
@@ -33,7 +33,8 @@ Group. Zakładu szyjącego i dostawców jeszcze nie wybraliśmy. Pokażemy ich z
   dodamy po uszyciu prototypów.
 - Ilustrację na stronie głównej, logo i teksty tej strony przygotowaliśmy z pomocą Claude. Teksty sprawdza
   zespół.
-- Na blogu publikujemy tylko własne zdjęcia autorów. Pod każdym wpisem piszemy, jak pomogło AI.
+- Zdjęcia na blogu są podpisane: własne zdjęcie autora albo „Ilustracja przygotowana z AI”. Pod każdym wpisem
+  piszemy, jak pomogło AI.
 - Każde użycie AI zapisujemy w rejestrze w raporcie z projektu.
 
 ## Kontakt
