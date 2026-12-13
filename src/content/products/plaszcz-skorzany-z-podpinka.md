@@ -18,7 +18,10 @@ benefits:
   - title: Planowane 3 lata gwarancji na szwy i zamki
     proof: Rok dłużej niż 2 lata ustawowej odpowiedzialności sprzedawcy za niezgodność towaru z umową.
     href: /gwarancja/
-images: []
+images:
+  - src: ../../assets/products/plaszcz-skorzany-z-podpinka/plaszcz__flat__in.jpg
+    alt: Rozpięty czarny płaszcz skórzany rozłożony na jasnym tle, z pikowaną podpinką w kolorze petrol wpiętą na zamki od środka obu pół
+    ai: true
 sizesAreExample: true
 care:
   - Mokry płaszcz susz na szerokim wieszaku, z dala od kaloryfera.
@@ -36,5 +39,5 @@ provenance:
     text: Indie, zakład, który pokażemy z nazwy, gdy go wybierzemy.
   - label: Zamki
     text: Planujemy metalowe i wymienne, jeden system we wszystkich modelach.
-updated: 2026-11-25
+updated: 2026-12-13
 ---

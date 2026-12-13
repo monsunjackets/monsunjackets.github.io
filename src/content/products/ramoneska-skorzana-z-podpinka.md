@@ -20,13 +20,9 @@ benefits:
     proof: Rok dłużej niż 2 lata ustawowej odpowiedzialności sprzedawcy za niezgodność towaru z umową.
     href: /gwarancja/
 images:
-  - src: ../../assets/products/ramoneska-skorzana-z-podpinka/ramoneska__liner-half.jpg
-    alt: Ramoneska z czarnej skóry z do połowy wpiętą pikowaną podpinką w kolorze petrol
-    ai: true
   - src: ../../assets/products/ramoneska-skorzana-z-podpinka/ramoneska__flat__in.jpg
-    alt: Ramoneska z wpiętą podpinką rozłożona na jasnym tle, obok szalik i okulary
+    alt: Rozpięta czarna ramoneska rozłożona na jasnym tle, z pikowaną podpinką w kolorze petrol wpiętą na zamki od środka obu pół
     ai: true
-    state: in
 sizes:
   - { size: S, chest: 52, chestWithLiner: 50, back: 62, sleeve: 62 }
   - { size: M, chest: 55, chestWithLiner: 53, back: 64, sleeve: 63 }
@@ -52,5 +48,5 @@ provenance:
     text: Indie, zakład, który pokażemy z nazwy, gdy go wybierzemy.
   - label: Zamki
     text: Planujemy metalowe i wymienne, jeden system we wszystkich modelach.
-updated: 2026-11-25
+updated: 2026-12-13
 ---
