@@ -3,16 +3,14 @@ title: "Kurtka skórzana na zimę: jak nosić ją od listopada do kwietnia"
 description: "Czy kurtka skórzana na zimę wystarczy, co nosić pod spodem i dlaczego krój wpływa na ciepło. Bez wymyślonych stopni, ze źródłami."
 keyword: kurtka skórzana na zimę
 author: milosz
-published: 2026-12-14
+published: 2026-12-13
 answer: "Kurtka skórzana nie ma jednej temperatury, do której wystarczy: producenci podają różne progi i nie piszą, jak je zmierzyli. Zimą ciepło dają warstwy pod spodem, które zatrzymują powietrze, i krój, który ich nie ściska. Pod skórę wkładasz sweter albo podpinkę, a gdy robi się cieplej, wyjmujesz je."
 photo:
-  src: ../../assets/dev/placeholder.jpg
-  alt: Miejsce na własne zdjęcie autora
-  by: do uzupełnienia
-  own: true
+  src: ../../assets/posts/kurtka-skorzana-na-zime/kurtka-skorzana-na-zime.jpg
+  alt: Czarna ramoneska z wpiętą pikowaną podpinką w kolorze petrol na wieszaku przy oszronionym oknie, za szybą zaśnieżona ulica z kamienicami
+  ai: true
 product: ramoneska-skorzana-z-podpinka
-aiUse: "Źródła wyszukał i pierwszą wersję tekstu napisał Claude (Anthropic). Tekst sprawdził i zatwierdził Miłosz L."
-draft: true
+aiUse: "Źródła wyszukał i pierwszą wersję tekstu napisał Claude (Anthropic). Ilustrację wygenerowaliśmy w Google Flow. Tekst sprawdził i zatwierdził Miłosz L."
 ---
 
 Skórzana kurtka kojarzy się z jesienią i wiosną. Sprawdziliśmy, co o noszeniu jej zimą mówią producenci kurtek,

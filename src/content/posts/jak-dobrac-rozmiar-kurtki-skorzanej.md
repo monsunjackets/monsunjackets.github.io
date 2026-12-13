@@ -3,16 +3,14 @@ title: "Jak dobrać rozmiar kurtki skórzanej, kupując przez internet"
 description: "Które wymiary zmierzyć, jak porównać je z tabelą sklepu, ile miejsca zostawić na sweter i co zrobić, gdy kurtka nie pasuje. Ze źródłami."
 keyword: jak dobrać rozmiar kurtki skórzanej
 author: filip
-published: 2026-12-14
+published: 2026-12-13
 answer: "Nie kieruj się samą literą na metce. Połóż płasko kurtkę, która dobrze na Tobie leży, zmierz szerokość pod pachami, długość pleców i rękaw, a potem porównaj wyniki z tabelą wymiarów sklepu. Zostaw miejsce na to, co nosisz pod spodem zimą. Jeśli kurtka nie pasuje, przy zakupie przez internet masz 14 dni na odstąpienie od umowy."
 photo:
-  src: ../../assets/dev/placeholder.jpg
-  alt: Miejsce na własne zdjęcie autora
-  by: do uzupełnienia
-  own: true
+  src: ../../assets/posts/jak-dobrac-rozmiar-kurtki-skorzanej/jak-dobrac-rozmiar-kurtki-skorzanej.jpg
+  alt: Koniakowa kurtka skórzana leży płasko na stole, centymetr krawiecki biegnie pod pachami od szwu do szwu, obok ołówek i notes
+  ai: true
 product: kurtka-skorzana-na-podpinke
-aiUse: "Źródła wyszukał i pierwszą wersję tekstu napisał Claude (Anthropic). Tekst sprawdził i zatwierdził Miłosz L."
-draft: true
+aiUse: "Źródła wyszukał i pierwszą wersję tekstu napisał Claude (Anthropic). Ilustrację wygenerowaliśmy w Google Flow. Tekst sprawdził i zatwierdził Miłosz L."
 ---
 
 Przy kurtce skórzanej zły rozmiar kosztuje najwięcej: odesłanie, czekanie na zwrot pieniędzy, drugie zamówienie.
