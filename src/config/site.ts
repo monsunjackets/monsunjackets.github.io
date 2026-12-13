@@ -27,7 +27,7 @@ export interface SiteConfig {
 
 export const site: SiteConfig = {
   url: 'https://monsunjackets.github.io',
-  ga4Id: null,
+  ga4Id: 'G-JX3JCF15NN',
   form: null,
   contactEmail: 'wearmonsun@gmail.com',
   gscVerification: null,
