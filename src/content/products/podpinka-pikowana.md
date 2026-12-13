@@ -40,5 +40,5 @@ provenance:
     text: Indie, zakład, który pokażemy z nazwy, gdy go wybierzemy.
   - label: Zamki
     text: Planujemy metalowe, ten sam system co w kurtkach MONSUN.
-updated: 2026-11-25
+updated: 2026-12-13
 ---

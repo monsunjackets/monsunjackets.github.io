@@ -48,5 +48,5 @@ provenance:
     text: Indie, zakład, który pokażemy z nazwy, gdy go wybierzemy.
   - label: Zamki
     text: Planujemy metalowe i wymienne, jeden system we wszystkich modelach.
-updated: 2026-11-25
+updated: 2026-12-13
 ---

@@ -1,7 +1,7 @@
 ---
 title: Polityka prywatności i plików cookie
 description: Kto i po co przetwarza Twoje dane z listy startowej, jak długo je przechowujemy oraz kiedy strona używa statystyk odwiedzin i plików cookie.
-updated: 2026-11-25
+updated: 2026-12-13
 ---
 
 ## Lista startowa
