@@ -40,6 +40,9 @@ export const site: SiteConfig = {
     { name: 'Instagram', url: 'https://www.instagram.com/monsunwear/' },
     { name: 'TikTok', url: 'https://www.tiktok.com/@monsun.wear' },
     { name: 'Facebook', url: 'https://www.facebook.com/profile.php?id=61597197557031' },
+    { name: 'LinkedIn', url: 'https://www.linkedin.com/in/monsun-wear-975501456/' },
+    { name: 'Pinterest', url: 'https://pl.pinterest.com/monsunwear/' },
+    { name: 'Reddit', url: 'https://www.reddit.com/user/wearmonsun/' },
   ],
   launchList: { deleteBy: '2027-02-28' },
 };
