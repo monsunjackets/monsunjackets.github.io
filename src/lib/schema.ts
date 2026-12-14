@@ -29,7 +29,7 @@ export interface OrganizationInput {
   /** Logo image: a site-root path or an absolute URL. */
   logo: string;
   email?: string;
-  /** Profiles of the organisation (https URLs), e.g. the @monsunjackets accounts. */
+  /** Profiles of the organisation (https URLs): site.social, the accounts the team runs. */
   sameAs?: readonly string[];
 }
 
